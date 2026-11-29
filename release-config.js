@@ -10,5 +10,5 @@ window.RELIEFCAM_SITE = {
     checksums: 'SHA256SUMS.txt'
   },
   issuesEnabled: false,
-  supportUrl: ''
+  supportUrl: 'https://ko-fi.com/bartoszorzechowski'
 };
