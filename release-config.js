@@ -6,8 +6,9 @@ window.RELIEFCAM_SITE = {
   assets: {
     windows: 'ReliefCAM-0.9.0-beta-win-x64-setup.exe',
     portable: 'ReliefCAM-0.9.0-beta-win-x64.zip',
-    appimage: 'ReliefCAM-0.9.0-beta-linux-x64.AppImage',
     linux: 'ReliefCAM-0.9.0-beta-linux-x64.tar.gz',
+    source: 'ReliefCAM-0.9.0-beta-source.tar.gz',
+    sbom: 'reliefcam-0.9.0-beta.spdx.json',
     checksums: 'SHA256SUMS.txt'
   },
   issuesEnabled: false,
