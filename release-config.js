@@ -1,7 +1,7 @@
 // Enable only after the approved release and all named assets are public.
 window.RELIEFCAM_SITE = {
   repository: 'Hoczer/ReliefCAM-Releases',
-  published: false,
+  published: true,
   tag: 'v0.9.1-beta',
   assets: {
     windows: 'Machivex-0.9.1-beta-win-x64-setup.exe',
