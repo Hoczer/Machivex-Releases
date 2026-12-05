@@ -6,6 +6,7 @@ Independent offline CAD/CAM for CNC milling, formerly ReliefCAM. Windows and Lin
 - [Oficjalna strona (PL)](https://hoczer.github.io/Machivex-Releases/pl.html)
 - [Help (EN)](https://hoczer.github.io/Machivex-Releases/help.html)
 - [Pomoc (PL)](https://hoczer.github.io/Machivex-Releases/pomoc.html)
+- Wiki: [CAD PL](https://hoczer.github.io/Machivex-Releases/cad.html) · [CAM PL](https://hoczer.github.io/Machivex-Releases/cam.html) · [CAD EN](https://hoczer.github.io/Machivex-Releases/cad-en.html) · [CAM EN](https://hoczer.github.io/Machivex-Releases/cam-en.html)
 - [Download v0.9.3-beta](https://github.com/Hoczer/Machivex-Releases/releases/tag/v0.9.3-beta)
 
 The complete corresponding application source is included in the release as `Machivex-0.9.3-beta-source.tar.gz`. This repository currently contains the distribution website, not the private development history.
