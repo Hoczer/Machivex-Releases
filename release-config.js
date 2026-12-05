@@ -11,6 +11,6 @@ window.RELIEFCAM_SITE = {
     sbom: 'machivex-0.9.2-beta.spdx.json',
     checksums: 'SHA256SUMS.txt'
   },
-  issuesEnabled: false,
+  issuesEnabled: true,
   supportUrl: 'https://ko-fi.com/bartoszorzechowski'
 };
