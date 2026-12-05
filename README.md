@@ -4,12 +4,12 @@ Independent offline CAD/CAM for CNC milling, formerly ReliefCAM. Windows and Lin
 
 - [Official website (EN)](https://hoczer.github.io/Machivex-Releases/)
 - [Oficjalna strona (PL)](https://hoczer.github.io/Machivex-Releases/pl.html)
-- [Download v0.9.2-beta](https://github.com/Hoczer/Machivex-Releases/releases/tag/v0.9.2-beta)
+- [Download v0.9.3-beta](https://github.com/Hoczer/Machivex-Releases/releases/tag/v0.9.3-beta)
 
-The complete corresponding application source is included in the release as `Machivex-0.9.2-beta-source.tar.gz`. This repository currently contains the distribution website, not the private development history.
+The complete corresponding application source is included in the release as `Machivex-0.9.3-beta-source.tar.gz`. This repository currently contains the distribution website, not the private development history.
 
-Beta software: independently verify generated NC before machining. Windows manually accepted; Linux CI regression and X11 startup passed, manual desktop acceptance pending.
+Beta software: independently verify generated NC before machining. Windows and Linux CI regression passed; Linux X11 startup passed. Physical controller and machine checks are still required.
 
 Voluntary support: https://ko-fi.com/bartoszorzechowski
 
-Users of 0.9.0-beta and 0.9.1-beta must download 0.9.2-beta manually because the previous update checker does not follow repository redirects.
+Users of 0.9.0-beta and 0.9.1-beta must download 0.9.3-beta manually because the previous update checker does not follow repository redirects.
